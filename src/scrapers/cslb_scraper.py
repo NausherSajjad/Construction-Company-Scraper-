@@ -1,4 +1,4 @@
-# Final Optmimzed code to test scraper independently
+# Final optmized code to test scraper independently
 
 # import re
 # import pandas as pd
@@ -27,12 +27,15 @@
 #     lines = [ln.strip() for ln in re.split(r'\r?\n', text) if ln.strip()]
 #     full_text = " ".join(lines)
 
+#     # Extract phone
 #     phone_match = re.search(r'\(?\d{3}\)?[\s\.\-]?\d{3}[\s\.\-]?\d{4}', full_text)
 #     phone = phone_match.group(0).strip() if phone_match else ""
 
+#     # Extract zip code
 #     zip_match = re.search(r'\b\d{5}(?:-\d{4})?\b', full_text)
 #     zip_code = zip_match.group(0) if zip_match else ""
 
+#     # Find city line (contains CA or zip code)
 #     city_line = ""
 #     for ln in lines:
 #         if re.search(r'\bCA\b', ln, flags=re.I) or re.search(r'\b\d{5}(?:-\d{4})?\b', ln):
@@ -45,16 +48,26 @@
 #         city_tmp = re.sub(r'\b\d{5}(?:-\d{4})?\b', '', city_tmp).strip().strip(',').strip()
 #         city = city_tmp
 
+#     # ---- Skip company name lines ----
+#     start_idx = 1  # always skip first line
+#     if len(lines) > 1:
+#         second = lines[1]
+#         # If 2nd line looks like part of company name (no digits, no CA, no zip)
+#         if not re.search(r'\d', second) and not re.search(r'\bCA\b', second, flags=re.I) and not re.search(r'\b\d{5}(?:-\d{4})?\b', second):
+#             start_idx = 2
+
+#     # Collect mailing address INCLUDING city line
 #     mailing_lines = []
-#     for ln in lines:
-#         if ln == city_line:
-#             break
+#     for ln in lines[start_idx:]:
 #         if phone and phone in ln:
 #             continue
 #         mailing_lines.append(ln)
+
+#     # Join lines to form full mailing address
 #     mailing_address = ", ".join(mailing_lines).strip()
 
 #     return mailing_address, city, zip_code, phone
+
 
 # def extract_date_from_text(text):
 #     if not text:
@@ -84,6 +97,7 @@
 #             continue
 #     return None
 
+
 # def calculate_years_in_business_from_date(issue_dt):
 #     if not issue_dt:
 #         return ""
@@ -93,17 +107,20 @@
 #         years -= 1
 #     return years if years >= 0 else 0
 
+
 # # Selenium setup
 # options = webdriver.ChromeOptions()
 # options.add_argument("--start-maximized")
 # driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()), options=options)
 # wait = WebDriverWait(driver, 10)
 
+
 # def safe_text_by_id(element_id):
 #     try:
 #         return driver.find_element(By.ID, element_id).text.strip()
 #     except Exception:
 #         return ""
+
 
 # # Scraper function
 # def scrape_cslb(company_name):
@@ -163,6 +180,7 @@
 #     except Exception:
 #         return {}
 
+
 # # Main 
 # columns = [
 #     "#", "Construction Company Name", "Mailing Address", "City", "Zip Code",
@@ -194,16 +212,398 @@
 
 # driver.quit()
 
+# # Final integration code with logging, error handling and name normalization with mailing adress including city & zip code 
 
-# #Final integration code 
+# import re
+# from datetime import datetime
+# from selenium.webdriver.common.by import By
+# import logging
+# from logging.handlers import RotatingFileHandler
 
+# # -----------------------------
+# # Logging setup
+# # -----------------------------
+# logger = logging.getLogger("CSLB")
+# logger.setLevel(logging.INFO)
+# handler = RotatingFileHandler("scraper.log", maxBytes=2_000_000, backupCount=5)
+# formatter = logging.Formatter("%(asctime)s - %(levelname)s - %(source)s - %(company)s - %(message)s")
+# handler.setFormatter(formatter)
+# logger.addHandler(handler)
+
+# # Name normalization (keep suffix)
+# def normalize_name(name: str) -> str:
+#     if not name:
+#         return ""
+#     name = name.lower().strip()
+#     name = name.replace("&", "and")
+#     name = re.sub(r"[^a-z0-9\s]", "", name)
+#     name = re.sub(r"\s+", " ", name)
+#     return name.strip()
+
+# # -----------------------------
+# # Helper functions
+# # -----------------------------
+# def parse_business_info(text):
+#     if not text:
+#         return "", "", "", ""
+#     text = re.sub(r'<br\s*/?>', '\n', text, flags=re.I)
+#     lines = [ln.strip() for ln in re.split(r'\r?\n', text) if ln.strip()]
+#     full_text = " ".join(lines)
+
+#     phone_match = re.search(r'\(?\d{3}\)?[\s\.\-]?\d{3}[\s\.\-]?\d{4}', full_text)
+#     phone = phone_match.group(0).strip() if phone_match else ""
+
+#     zip_match = re.search(r'\b\d{5}(?:-\d{4})?\b', full_text)
+#     zip_code = zip_match.group(0) if zip_match else ""
+
+#     city_line = ""
+#     for ln in lines:
+#         if re.search(r'\bCA\b', ln, flags=re.I) or re.search(r'\b\d{5}(?:-\d{4})?\b', ln):
+#             city_line = ln
+#             break
+#     city = ""
+#     if city_line:
+#         city_tmp = re.sub(r'\bCA\b', '', city_line, flags=re.I)
+#         city_tmp = re.sub(r'\b\d{5}(?:-\d{4})?\b', '', city_tmp).strip().strip(',').strip()
+#         city = city_tmp
+
+#     start_idx = 1
+#     if len(lines) > 1:
+#         second = lines[1]
+#         if not re.search(r'\d', second) and not re.search(r'\bCA\b', second, flags=re.I) and not re.search(r'\b\d{5}(?:-\d{4})?\b', second):
+#             start_idx = 2
+
+#     mailing_lines = []
+#     for ln in lines[start_idx:]:
+#         if phone and phone in ln:
+#             continue
+#         mailing_lines.append(ln)
+
+#     mailing_address = ", ".join(mailing_lines).strip()
+#     return mailing_address, city, zip_code, phone
+
+# def extract_date_from_text(text):
+#     if not text:
+#         return None
+#     patterns = [
+#         r'(\d{1,2}/\d{1,2}/\d{4})',
+#         r'(\d{1,2}/\d{1,2}/\d{2})',
+#         r'([A-Za-z]{3,9}\s+\d{1,2},\s*\d{4})',
+#         r'(\d{4}-\d{2}-\d{2})'
+#     ]
+#     found = None
+#     for p in patterns:
+#         m = re.search(p, text)
+#         if m:
+#             found = m.group(1)
+#             break
+#     if not found:
+#         found = text.split()[0]
+#     fmts = ["%m/%d/%Y", "%m/%d/%y", "%B %d, %Y", "%b %d, %Y", "%Y-%m-%d"]
+#     for fmt in fmts:
+#         try:
+#             return datetime.strptime(found, fmt)
+#         except Exception:
+#             continue
+#     return None
+
+# def safe_text_by_id(driver, element_id):
+#     try:
+#         return driver.find_element(By.ID, element_id).text.strip()
+#     except Exception:
+#         return ""
+
+# # -----------------------------
+# # CSLB scraper function
+# # -----------------------------
+# def scrape_cslb(company_name, driver, wait):
+#     url = "https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx"
+#     driver.get(url)
+#     print(f"🌐 Navigated to CSLB page for: {company_name}")
+
+#     try:
+#         wait.until(lambda d: d.find_element(By.ID, "BusNameButton")).click()
+#         search_input = wait.until(lambda d: d.find_element(By.ID, "MainContent_NextName"))
+#         search_input.clear()
+#         search_input.send_keys(company_name)
+#         driver.find_element(By.ID, "MainContent_Contractor_Business_Name_Button").click()
+#         wait.until(lambda d: d.find_element(By.ID, "MainContent_dlMain"))
+
+#         result_name = safe_text_by_id(driver, "MainContent_dlMain_lblName_0")
+#         if not result_name or normalize_name(company_name) != normalize_name(result_name):
+#             msg = f"Name mismatch '{company_name}' -> found '{result_name}'"
+#             print(f"⚠️ {msg}")
+#             logger.warning(msg, extra={'source': 'CSLB', 'company': company_name})
+#             return {}
+
+#         license_number = safe_text_by_id(driver, "MainContent_dlMain_hlLicense_0")
+#         city_summary = safe_text_by_id(driver, "MainContent_dlMain_lblCity_0")
+#         status = safe_text_by_id(driver, "MainContent_dlMain_lblLicenseStatus_0")
+
+#         try:
+#             driver.find_element(By.ID, "MainContent_dlMain_hlLicense_0").click()
+#             wait.until(lambda d: d.find_element(By.ID, "MainContent_BusInfo"))
+#         except Exception:
+#             pass
+
+#         bus_info = safe_text_by_id(driver, "MainContent_BusInfo")
+#         entity = safe_text_by_id(driver, "MainContent_Entity")
+#         issue_text = safe_text_by_id(driver, "MainContent_IssDt")
+
+#         mailing_address, parsed_city, zip_code, phone = parse_business_info(bus_info)
+#         final_city = parsed_city if parsed_city else city_summary
+#         issue_dt = extract_date_from_text(issue_text)
+
+#         # Updated logic for Years in Business
+#         if issue_dt:
+#             years_in_business = f"Since {issue_dt.year}"
+#         else:
+#             years_in_business = ""
+
+#         print(f"✅ CSLB scraping completed for: {company_name}")
+#         return {
+#             "Mailing Address": mailing_address,
+#             "City": final_city,
+#             "Zip Code": zip_code,
+#             "Phone": phone,
+#             "License Numbers": license_number,
+#             "License Types": status,
+#             "Business Type": entity,
+#             "Years in Business": years_in_business
+#         }
+
+#     except Exception as e:
+#         msg = f"Error scraping {company_name}"
+#         print(f"❌ {msg}")
+#         logger.error(msg, extra={'source': 'CSLB', 'company': company_name})
+#         return {}
+
+# Final coode
+
+# import re
+# from datetime import datetime
+# from selenium.webdriver.common.by import By
+# import logging
+# from logging.handlers import RotatingFileHandler
+
+# # -----------------------------
+# # Logging setup
+# # -----------------------------
+# logger = logging.getLogger("CSLB")
+# logger.setLevel(logging.INFO)
+# handler = RotatingFileHandler("scraper.log", maxBytes=2_000_000, backupCount=5)
+# formatter = logging.Formatter("%(asctime)s - %(levelname)s - %(source)s - %(company)s - %(message)s")
+# handler.setFormatter(formatter)
+# logger.addHandler(handler)
+
+# # Name normalization (keep suffix)
+# def normalize_name(name: str) -> str:
+#     if not name:
+#         return ""
+#     name = name.lower().strip()
+#     name = name.replace("&", "and")
+#     name = re.sub(r"[^a-z0-9\s]", "", name)
+#     name = re.sub(r"\s+", " ", name)
+#     return name.strip()
+
+# # -----------------------------
+# # Helper functions
+# # -----------------------------
+# def parse_business_info(text):
+#     if not text:
+#         return "", "", "", ""
+#     text = re.sub(r'<br\s*/?>', '\n', text, flags=re.I)
+#     lines = [ln.strip() for ln in re.split(r'\r?\n', text) if ln.strip()]
+#     full_text = " ".join(lines)
+
+#     phone_match = re.search(r'\(?\d{3}\)?[\s\.\-]?\d{3}[\s\.\-]?\d{4}', full_text)
+#     phone = phone_match.group(0).strip() if phone_match else ""
+
+#     zip_match = re.search(r'\b\d{5}(?:-\d{4})?\b', full_text)
+#     zip_code = zip_match.group(0) if zip_match else ""
+
+#     city_line = ""
+#     for ln in lines:
+#         if re.search(r'\bCA\b', ln, flags=re.I) or re.search(r'\b\d{5}(?:-\d{4})?\b', ln):
+#             city_line = ln
+#             break
+#     city = ""
+#     if city_line:
+#         city_tmp = re.sub(r'\bCA\b', '', city_line, flags=re.I)
+#         city_tmp = re.sub(r'\b\d{5}(?:-\d{4})?\b', '', city_tmp).strip().strip(',').strip()
+#         city = city_tmp
+
+#     start_idx = 1
+#     if len(lines) > 1:
+#         second = lines[1]
+#         if not re.search(r'\d', second) and not re.search(r'\bCA\b', second, flags=re.I) and not re.search(r'\b\d{5}(?:-\d{4})?\b', second):
+#             start_idx = 2
+
+#     mailing_lines = []
+#     for ln in lines[start_idx:]:
+#         if phone and phone in ln:
+#             continue
+#         mailing_lines.append(ln)
+
+#     mailing_address = ", ".join(mailing_lines).strip()
+
+#     # -----------------------------
+#     # NEW LOGIC: Remove city + zip from mailing address
+#     # -----------------------------
+#     if city:
+#         mailing_address = mailing_address.replace(city, "").strip(", ").strip()
+#     if zip_code:
+#         mailing_address = mailing_address.replace(zip_code, "").strip(", ").strip()
+
+#     return mailing_address, city, zip_code, phone
+
+# def extract_date_from_text(text):
+#     if not text:
+#         return None
+#     patterns = [
+#         r'(\d{1,2}/\d{1,2}/\d{4})',
+#         r'(\d{1,2}/\d{1,2}/\d{2})',
+#         r'([A-Za-z]{3,9}\s+\d{1,2},\s*\d{4})',
+#         r'(\d{4}-\d{2}-\d{2})'
+#     ]
+#     found = None
+#     for p in patterns:
+#         m = re.search(p, text)
+#         if m:
+#             found = m.group(1)
+#             break
+#     if not found:
+#         found = text.split()[0]
+#     fmts = ["%m/%d/%Y", "%m/%d/%y", "%B %d, %Y", "%b %d, %Y", "%Y-%m-%d"]
+#     for fmt in fmts:
+#         try:
+#             return datetime.strptime(found, fmt)
+#         except Exception:
+#             continue
+#     return None
+
+# def safe_text_by_id(driver, element_id):
+#     try:
+#         return driver.find_element(By.ID, element_id).text.strip()
+#     except Exception:
+#         return ""
+
+# # -----------------------------
+# # CSLB scraper function
+# # -----------------------------
+# def scrape_cslb(company_name, driver, wait):
+#     url = "https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx"
+#     driver.get(url)
+#     print(f"🌐 Navigated to CSLB page for: {company_name}")
+
+#     try:
+#         wait.until(lambda d: d.find_element(By.ID, "BusNameButton")).click()
+#         search_input = wait.until(lambda d: d.find_element(By.ID, "MainContent_NextName"))
+#         search_input.clear()
+#         search_input.send_keys(company_name)
+#         driver.find_element(By.ID, "MainContent_Contractor_Business_Name_Button").click()
+#         wait.until(lambda d: d.find_element(By.ID, "MainContent_dlMain"))
+
+#         result_name = safe_text_by_id(driver, "MainContent_dlMain_lblName_0")
+#         if not result_name or normalize_name(company_name) != normalize_name(result_name):
+#             msg = f"Name mismatch '{company_name}' -> found '{result_name}'"
+#             print(f"⚠️ {msg}")
+#             logger.warning(msg, extra={'source': 'CSLB', 'company': company_name})
+#             return {}
+
+#         license_number = safe_text_by_id(driver, "MainContent_dlMain_hlLicense_0")
+#         city_summary = safe_text_by_id(driver, "MainContent_dlMain_lblCity_0")
+#         status = safe_text_by_id(driver, "MainContent_dlMain_lblLicenseStatus_0")
+
+#         try:
+#             driver.find_element(By.ID, "MainContent_dlMain_hlLicense_0").click()
+#             wait.until(lambda d: d.find_element(By.ID, "MainContent_BusInfo"))
+#         except Exception:
+#             pass
+
+#         bus_info = safe_text_by_id(driver, "MainContent_BusInfo")
+#         entity = safe_text_by_id(driver, "MainContent_Entity")
+#         issue_text = safe_text_by_id(driver, "MainContent_IssDt")
+
+#         mailing_address, parsed_city, zip_code, phone = parse_business_info(bus_info)
+#         final_city = parsed_city if parsed_city else city_summary
+#         issue_dt = extract_date_from_text(issue_text)
+
+#         # Updated logic for Years in Business
+#         if issue_dt:
+#             years_in_business = f"Since {issue_dt.year}"
+#         else:
+#             years_in_business = ""
+
+#         print(f"✅ CSLB scraping completed for: {company_name}")
+#         return {
+#             "Mailing Address": mailing_address,
+#             "City": final_city,
+#             "Zip Code": zip_code,
+#             "Phone": phone,
+#             "License Numbers": license_number,
+#             "License Types": status,
+#             "Business Type": entity,
+#             "Years in Business": years_in_business
+#         }
+
+#     except Exception as e:
+#         msg = f"Error scraping {company_name}"
+#         print(f"❌ {msg}")
+#         logger.error(msg, extra={'source': 'CSLB', 'company': company_name})
+#         return {}
+
+
+#Final version 
 import re
 from datetime import datetime
 from selenium.webdriver.common.by import By
+import logging
+from logging.handlers import RotatingFileHandler
 
 # -----------------------------
-# Helper functions (unchanged)
+# Logging setup
 # -----------------------------
+logger = logging.getLogger("CSLB")
+logger.setLevel(logging.INFO)
+handler = RotatingFileHandler("scraper.log", maxBytes=2_000_000, backupCount=5)
+formatter = logging.Formatter("%(asctime)s - %(levelname)s - %(source)s - %(company)s - %(message)s")
+handler.setFormatter(formatter)
+logger.addHandler(handler)
+
+# Name normalization (keep suffix)
+def normalize_name(name: str) -> str:
+    if not name:
+        return ""
+    name = name.lower().strip()
+    name = name.replace("&", "and")
+    name = re.sub(r"[^a-z0-9\s]", "", name)
+    name = re.sub(r"\s+", " ", name)
+    return name.strip()
+
+# -----------------------------
+# Helper functions
+# -----------------------------
+def extract_street_address(address):
+    """
+    Extracts only the street address from a mailing address,
+    removing city, state, and zip.
+    Handles edge cases like multi-line addresses or missing data.
+    """
+    if not address:
+        return ""
+    
+    # Split into words and find the first part that looks like street address
+    lines = [line.strip() for line in re.split(r'\r?\n', address) if line.strip()]
+    for line in lines:
+        # Look for line starting with number (house/building number)
+        match = re.match(r"^\d+\s+[A-Za-z0-9\s]+", line)
+        if match:
+            street = match.group(0).strip()
+            return street
+    # Fallback: take first line if no number detected
+    return lines[0] if lines else ""
+
 def parse_business_info(text):
     if not text:
         return "", "", "", ""
@@ -222,21 +622,30 @@ def parse_business_info(text):
         if re.search(r'\bCA\b', ln, flags=re.I) or re.search(r'\b\d{5}(?:-\d{4})?\b', ln):
             city_line = ln
             break
-
     city = ""
     if city_line:
         city_tmp = re.sub(r'\bCA\b', '', city_line, flags=re.I)
         city_tmp = re.sub(r'\b\d{5}(?:-\d{4})?\b', '', city_tmp).strip().strip(',').strip()
         city = city_tmp
 
+    start_idx = 1
+    if len(lines) > 1:
+        second = lines[1]
+        if not re.search(r'\d', second) and not re.search(r'\bCA\b', second, flags=re.I) and not re.search(r'\b\d{5}(?:-\d{4})?\b', second):
+            start_idx = 2
+
     mailing_lines = []
-    for ln in lines:
-        if ln == city_line:
-            break
+    for ln in lines[start_idx:]:
         if phone and phone in ln:
             continue
         mailing_lines.append(ln)
-    mailing_address = ", ".join(mailing_lines).strip()
+
+    mailing_address_raw = " ".join(mailing_lines).strip()
+    
+    # -----------------------------
+    # NEW LOGIC: Extract only street address (universal)
+    # -----------------------------
+    mailing_address = extract_street_address(mailing_address_raw)
 
     return mailing_address, city, zip_code, phone
 
@@ -265,15 +674,6 @@ def extract_date_from_text(text):
             continue
     return None
 
-def calculate_years_in_business_from_date(issue_dt):
-    if not issue_dt:
-        return ""
-    today = datetime.now()
-    years = today.year - issue_dt.year
-    if (today.month, today.day) < (issue_dt.month, issue_dt.day):
-        years -= 1
-    return years if years >= 0 else 0
-
 def safe_text_by_id(driver, element_id):
     try:
         return driver.find_element(By.ID, element_id).text.strip()
@@ -297,8 +697,10 @@ def scrape_cslb(company_name, driver, wait):
         wait.until(lambda d: d.find_element(By.ID, "MainContent_dlMain"))
 
         result_name = safe_text_by_id(driver, "MainContent_dlMain_lblName_0")
-        if not result_name or company_name.upper() != result_name.upper():
-            print(f"⚠️ Name mismatch for '{company_name}' -> found '{result_name}'")
+        if not result_name or normalize_name(company_name) != normalize_name(result_name):
+            msg = f"Name mismatch '{company_name}' -> found '{result_name}'"
+            print(f"⚠️ {msg}")
+            logger.warning(msg, extra={'source': 'CSLB', 'company': company_name})
             return {}
 
         license_number = safe_text_by_id(driver, "MainContent_dlMain_hlLicense_0")
@@ -317,9 +719,13 @@ def scrape_cslb(company_name, driver, wait):
 
         mailing_address, parsed_city, zip_code, phone = parse_business_info(bus_info)
         final_city = parsed_city if parsed_city else city_summary
-
         issue_dt = extract_date_from_text(issue_text)
-        years_in_business = calculate_years_in_business_from_date(issue_dt)
+
+        # Updated logic for Years in Business
+        if issue_dt:
+            years_in_business = f"Since {issue_dt.year}"
+        else:
+            years_in_business = ""
 
         print(f"✅ CSLB scraping completed for: {company_name}")
         return {
@@ -333,152 +739,8 @@ def scrape_cslb(company_name, driver, wait):
             "Years in Business": years_in_business
         }
 
-    except Exception:
-        print(f"❌ Error scraping {company_name}, skipping...")
+    except Exception as e:
+        msg = f"Error scraping {company_name}"
+        print(f"❌ {msg}")
+        logger.error(msg, extra={'source': 'CSLB', 'company': company_name})
         return {}
-
-
- #Final optimised code  with one more comparisons 
-
-# import re
-# from datetime import datetime
-# from selenium.webdriver.common.by import By
-
-# # -----------------------------
-# # Helper functions
-# # -----------------------------
-# def parse_business_info(text):
-#     if not text:
-#         return "", "", "", ""
-
-#     lines = [ln.strip() for ln in re.sub(r'<br\s*/?>', '\n', text, flags=re.I).splitlines() if ln.strip()]
-#     full_text = " ".join(lines)
-
-#     phone_match = re.search(r'\(?\d{3}\)?[\s.\-]?\d{3}[\s.\-]?\d{4}', full_text)
-#     phone = phone_match.group(0) if phone_match else ""
-
-#     zip_matches = re.findall(r'\b\d{5}(?:-\d{4})?\b', full_text)
-#     zip_code = zip_matches[-1] if zip_matches else ""  # last number as zip
-
-#     city_line = next((ln for ln in lines if re.search(r'\b[A-Z]{2}\b', ln) or re.search(r'\b\d{5}(?:-\d{4})?\b', ln)), "")
-#     city = ""
-#     if city_line:
-#         city = re.sub(r'\b[A-Z]{2}\b', '', city_line)
-#         city = re.sub(r'\b\d{5}(?:-\d{4})?\b', '', city).strip().strip(',')
-
-#     mailing_address = ", ".join(
-#         ln for ln in lines if ln != city_line and phone not in ln
-#     ).strip()
-
-#     return mailing_address, city, zip_code, phone
-
-
-# def extract_date_from_text(text):
-#     if not text:
-#         return None
-
-#     patterns = [
-#         r'(\d{1,2}/\d{1,2}/\d{4})',
-#         r'(\d{1,2}/\d{1,2}/\d{2})',
-#         r'([A-Za-z]{3,9}\s+\d{1,2},\s*\d{4})',
-#         r'(\d{4}-\d{2}-\d{2})'
-#     ]
-#     found = next((re.search(p, text).group(1) for p in patterns if re.search(p, text)), text.split()[0])
-#     fmts = ["%m/%d/%Y", "%m/%d/%y", "%B %d, %Y", "%b %d, %Y", "%Y-%m-%d"]
-
-#     for fmt in fmts:
-#         try:
-#             return datetime.strptime(found, fmt)
-#         except Exception:
-#             continue
-#     return None
-
-
-# def calculate_years_in_business_from_date(issue_dt):
-#     if not issue_dt:
-#         return ""
-#     today = datetime.now()
-#     years = today.year - issue_dt.year
-#     if (today.month, today.day) < (issue_dt.month, issue_dt.day):
-#         years -= 1
-#     return max(years, 0)
-
-
-# def safe_text_by_id(driver, element_id):
-#     try:
-#         return driver.find_element(By.ID, element_id).text.strip()
-#     except Exception:
-#         return ""
-
-
-# # -----------------------------
-# # CSLB scraper function
-# # -----------------------------
-# def scrape_cslb(company_name, driver, wait):
-#     url = "https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx"
-#     driver.get(url)
-#     print(f"🌐 Navigated to CSLB page for: {company_name}")
-
-#     try:
-#         # Search for company
-#         wait.until(lambda d: d.find_element(By.ID, "BusNameButton")).click()
-#         search_input = wait.until(lambda d: d.find_element(By.ID, "MainContent_NextName"))
-#         search_input.clear()
-#         search_input.send_keys(company_name)
-#         driver.find_element(By.ID, "MainContent_Contractor_Business_Name_Button").click()
-#         wait.until(lambda d: d.find_element(By.ID, "MainContent_dlMain"))
-
-#         # First comparison: search results
-#         result_name = safe_text_by_id(driver, "MainContent_dlMain_lblName_0")
-#         if not result_name or company_name.upper() != result_name.upper():
-#             print(f"⚠️ Name mismatch for '{company_name}' -> found '{result_name}'")
-#             return {}
-
-#         license_number = safe_text_by_id(driver, "MainContent_dlMain_hlLicense_0")
-#         city_summary = safe_text_by_id(driver, "MainContent_dlMain_lblCity_0")
-#         status = safe_text_by_id(driver, "MainContent_dlMain_lblLicenseStatus_0")
-
-#         # Click license link
-#         try:
-#             driver.find_element(By.ID, "MainContent_dlMain_hlLicense_0").click()
-#             wait.until(lambda d: d.find_element(By.ID, "MainContent_BusInfo"))
-#         except Exception:
-#             pass
-
-#         # Second comparison: license detail page
-#         bus_info = safe_text_by_id(driver, "MainContent_BusInfo")
-#         lines = [ln.strip() for ln in bus_info.splitlines() if ln.strip()]
-#         company_name_lines = []
-#         for ln in lines:
-#             if re.search(r'\d', ln):  # stop at first line with number (address starts)
-#                 break
-#             company_name_lines.append(ln)
-#         full_company_name = " ".join(company_name_lines)
-#         if company_name.upper() != full_company_name.upper():
-#             print(f"⚠️ License page company mismatch for '{company_name}' -> found '{full_company_name}'")
-#             return {}
-
-#         entity = safe_text_by_id(driver, "MainContent_Entity")
-#         issue_text = safe_text_by_id(driver, "MainContent_IssDt")
-
-#         mailing_address, parsed_city, zip_code, phone = parse_business_info(bus_info)
-#         final_city = parsed_city if parsed_city else city_summary
-
-#         issue_dt = extract_date_from_text(issue_text)
-#         years_in_business = calculate_years_in_business_from_date(issue_dt)
-
-#         print(f"✅ CSLB scraping completed for: {company_name}")
-#         return {
-#             "Mailing Address": mailing_address,
-#             "City": final_city,
-#             "Zip Code": zip_code,
-#             "Phone": phone,
-#             "License Numbers": license_number,
-#             "License Types": status,
-#             "Business Type": entity,
-#             "Years in Business": years_in_business
-#         }
-
-#     except Exception:
-#         print(f"❌ Error scraping {company_name}, skipping...")
-#         return {}

@@ -1,0 +1,573 @@
+2025-09-22 17:47:55,900 | INFO | [CSLB] Navigated to CSLB page | Company: National Air & Energy | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:48:01,811 | ERROR | [CSLB][Network/Parse Error] Error scraping National Air & Energy: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: National Air & Energy | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:48:53,229 | INFO | [CSLB] Navigated to CSLB page | Company: A PREMAN ROOFING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:48:57,780 | ERROR | [CSLB][Network/Parse Error] Error scraping A PREMAN ROOFING INC: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: A PREMAN ROOFING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:49:41,797 | INFO | [CSLB] Navigated to CSLB page | Company: A/S GENERAL CONTRACTING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:49:47,576 | ERROR | [CSLB][Network/Parse Error] Error scraping A/S GENERAL CONTRACTING: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: A/S GENERAL CONTRACTING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:50:18,446 | INFO | [CSLB] Navigated to CSLB page | Company: ACE HAULING SERVICES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:50:24,250 | ERROR | [CSLB][Network/Parse Error] Error scraping ACE HAULING SERVICES INC: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: ACE HAULING SERVICES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:50:53,685 | INFO | [CSLB] Navigated to CSLB page | Company: ACKER STONE INDUSTRIES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:50:58,377 | ERROR | [CSLB][Network/Parse Error] Error scraping ACKER STONE INDUSTRIES INC: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: ACKER STONE INDUSTRIES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:51:19,066 | INFO | [CSLB] Navigated to CSLB page | Company: ADAMS ENGINEERING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:51:23,823 | ERROR | [CSLB][Network/Parse Error] Error scraping ADAMS ENGINEERING INC: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: ADAMS ENGINEERING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:51:51,108 | INFO | [CSLB] Navigated to CSLB page | Company: ALL ACCESS SERVICES | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:51:56,885 | ERROR | [CSLB][Network/Parse Error] Error scraping ALL ACCESS SERVICES: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: ALL ACCESS SERVICES | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:52:21,346 | INFO | [CSLB] Navigated to CSLB page | Company: ALL COUNTY ENVIRONMENTAL & RESTORATION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:52:27,098 | ERROR | [CSLB][Network/Parse Error] Error scraping ALL COUNTY ENVIRONMENTAL & RESTORATION INC: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: ALL COUNTY ENVIRONMENTAL & RESTORATION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:52:49,536 | INFO | [CSLB] Navigated to CSLB page | Company: ALL GUARD ROOFING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:52:54,251 | ERROR | [CSLB][Network/Parse Error] Error scraping ALL GUARD ROOFING: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: ALL GUARD ROOFING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:53:19,500 | INFO | [CSLB] Navigated to CSLB page | Company: ALLIANCE ENVIRONMENTAL GROUP LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:53:24,281 | ERROR | [CSLB][Network/Parse Error] Error scraping ALLIANCE ENVIRONMENTAL GROUP LLC: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: ALLIANCE ENVIRONMENTAL GROUP LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:53:55,398 | INFO | [CSLB] Navigated to CSLB page | Company: ALLIED PLUMBING & FIRE SUPPLY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:54:00,102 | ERROR | [CSLB][Network/Parse Error] Error scraping ALLIED PLUMBING & FIRE SUPPLY: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: ALLIED PLUMBING & FIRE SUPPLY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:54:22,780 | INFO | [CSLB] Navigated to CSLB page | Company: ALPINE FENCE COMPANY INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 17:54:27,517 | ERROR | [CSLB][Network/Parse Error] Error scraping ALPINE FENCE COMPANY INC: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0xd30c13+66051]
+	GetHandleVerifier [0x0xd30c54+66116]
+	(No symbol) [0x0xb0db33]
+	(No symbol) [0x0xb578a8]
+	(No symbol) [0x0xb57c4b]
+	(No symbol) [0x0xb9e0a2]
+	(No symbol) [0x0xb79fd4]
+	(No symbol) [0x0xb9b7f1]
+	(No symbol) [0x0xb79d86]
+	(No symbol) [0x0xb4b53e]
+	(No symbol) [0x0xb4c414]
+	GetHandleVerifier [0x0xf78a13+2457603]
+	GetHandleVerifier [0x0xf739d2+2437058]
+	GetHandleVerifier [0x0xd597f2+232930]
+	GetHandleVerifier [0x0xd49a18+167944]
+	GetHandleVerifier [0x0xd5092d+196381]
+	GetHandleVerifier [0x0xd38ee8+99544]
+	GetHandleVerifier [0x0xd39082+99954]
+	GetHandleVerifier [0x0xd2322a+10266]
+	BaseThreadInitThunk [0x0x76335d49+25]
+	RtlInitializeExceptionChain [0x0x7710d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x7710d661+561]
+ | Company: ALPINE FENCE COMPANY INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:08:41,433 | INFO | [CSLB] Navigated to CSLB page | Company: National Air & Energy | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:08:44,875 | INFO | [CSLB][Success] Completed scraping | Company: National Air & Energy | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:09:30,000 | INFO | [CSLB] Navigated to CSLB page | Company: A PREMAN ROOFING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:09:32,947 | INFO | [CSLB][Success] Completed scraping | Company: A PREMAN ROOFING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:10:03,900 | INFO | [CSLB] Navigated to CSLB page | Company: A/S GENERAL CONTRACTING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:10:06,619 | INFO | [CSLB][Success] Completed scraping | Company: A/S GENERAL CONTRACTING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:10:29,404 | INFO | [CSLB] Navigated to CSLB page | Company: ACE HAULING SERVICES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:10:30,838 | WARNING | [CSLB][Parse Error] Name mismatch for 'ACE HAULING SERVICES INC' -> found 'ACE HEATING & AIR CONDITIONING' | Company: ACE HAULING SERVICES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:10:48,793 | INFO | [CSLB] Navigated to CSLB page | Company: ACKER STONE INDUSTRIES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:10:50,172 | WARNING | [CSLB][Parse Error] Name mismatch for 'ACKER STONE INDUSTRIES INC' -> found 'ACKER TILE COMPANY' | Company: ACKER STONE INDUSTRIES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:07,384 | INFO | [CSLB] Navigated to CSLB page | Company: ADAMS ENGINEERING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:10,114 | INFO | [CSLB][Success] Completed scraping | Company: ADAMS ENGINEERING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:34,260 | INFO | [CSLB] Navigated to CSLB page | Company: ALL ACCESS SERVICES | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:36,967 | INFO | [CSLB][Success] Completed scraping | Company: ALL ACCESS SERVICES | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,414 | ERROR | [CSLB][Network/Parse Error] Error scraping ALL COUNTY ENVIRONMENTAL & RESTORATION INC | Company: ALL COUNTY ENVIRONMENTAL & RESTORATION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,424 | ERROR | [CSLB][Network/Parse Error] Error scraping ALL GUARD ROOFING | Company: ALL GUARD ROOFING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,449 | ERROR | [CSLB][Network/Parse Error] Error scraping ALLIANCE ENVIRONMENTAL GROUP LLC | Company: ALLIANCE ENVIRONMENTAL GROUP LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,464 | ERROR | [CSLB][Network/Parse Error] Error scraping ALLIED PLUMBING & FIRE SUPPLY | Company: ALLIED PLUMBING & FIRE SUPPLY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,480 | ERROR | [CSLB][Network/Parse Error] Error scraping ALPINE FENCE COMPANY INC | Company: ALPINE FENCE COMPANY INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,489 | ERROR | [CSLB][Network/Parse Error] Error scraping AMERICAN ASPHALT & CONCRETE INC | Company: AMERICAN ASPHALT & CONCRETE INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,500 | ERROR | [CSLB][Network/Parse Error] Error scraping AMERICAN HOME BUTLER INC | Company: AMERICAN HOME BUTLER INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,511 | ERROR | [CSLB][Network/Parse Error] Error scraping AMERICAN RENTALS INC | Company: AMERICAN RENTALS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,518 | ERROR | [CSLB][Network/Parse Error] Error scraping AMG DEMOLITION AND ENVIRONMENTAL SERVICE INC | Company: AMG DEMOLITION AND ENVIRONMENTAL SERVICE INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,528 | ERROR | [CSLB][Network/Parse Error] Error scraping ANDREW LAUREN SURFACES INC | Company: ANDREW LAUREN SURFACES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,535 | ERROR | [CSLB][Network/Parse Error] Error scraping APEX LIGHTING AND ELECTRIC INC | Company: APEX LIGHTING AND ELECTRIC INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,551 | ERROR | [CSLB][Network/Parse Error] Error scraping APPTEK INC | Company: APPTEK INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,560 | ERROR | [CSLB][Network/Parse Error] Error scraping AQUA PRO ROOTER INC | Company: AQUA PRO ROOTER INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,568 | ERROR | [CSLB][Network/Parse Error] Error scraping AS INDUSTIRES | Company: AS INDUSTIRES | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,579 | ERROR | [CSLB][Network/Parse Error] Error scraping AS INDUSTRIES | Company: AS INDUSTRIES | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,585 | ERROR | [CSLB][Network/Parse Error] Error scraping ATLAS CONSTRUCTION SUPPLY INC | Company: ATLAS CONSTRUCTION SUPPLY INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,594 | ERROR | [CSLB][Network/Parse Error] Error scraping AZTEC FIRE & SAFETY INC | Company: AZTEC FIRE & SAFETY INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,601 | ERROR | [CSLB][Network/Parse Error] Error scraping AZTEC SHEET METAL | Company: AZTEC SHEET METAL | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,611 | ERROR | [CSLB][Network/Parse Error] Error scraping BAKER ELECTRIC & RENEWABLES LLC | Company: BAKER ELECTRIC & RENEWABLES LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,617 | ERROR | [CSLB][Network/Parse Error] Error scraping BARNETT QUALITY CONTROL SERVICES INC | Company: BARNETT QUALITY CONTROL SERVICES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,626 | ERROR | [CSLB][Network/Parse Error] Error scraping BEACH CITIES COATINGS | Company: BEACH CITIES COATINGS | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,632 | ERROR | [CSLB][Network/Parse Error] Error scraping BEACON RESTORATION | Company: BEACON RESTORATION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,638 | ERROR | [CSLB][Network/Parse Error] Error scraping BELFOR USA GROUP | Company: BELFOR USA GROUP | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,645 | ERROR | [CSLB][Network/Parse Error] Error scraping BERKLEY CONSTRUCTION INC | Company: BERKLEY CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,651 | ERROR | [CSLB][Network/Parse Error] Error scraping BFS GROUP OF CALIFORNIA LLC | Company: BFS GROUP OF CALIFORNIA LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,662 | ERROR | [CSLB][Network/Parse Error] Error scraping BILL HOWE PLUMBING HEATING  | Company: BILL HOWE PLUMBING HEATING  | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,668 | ERROR | [CSLB][Network/Parse Error] Error scraping BOB TURNER S CRANE SERVICE INC | Company: BOB TURNER S CRANE SERVICE INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,675 | ERROR | [CSLB][Network/Parse Error] Error scraping BOLD BUILDS CONSTRUCTION INC | Company: BOLD BUILDS CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,681 | ERROR | [CSLB][Network/Parse Error] Error scraping BOLD FLOOD AND FIRE INC | Company: BOLD FLOOD AND FIRE INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,688 | ERROR | [CSLB][Network/Parse Error] Error scraping BOYCE S ROOFING AND REPAIR | Company: BOYCE S ROOFING AND REPAIR | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,695 | ERROR | [CSLB][Network/Parse Error] Error scraping BRUCE VANDERVEEN CONSTRUCTION INC | Company: BRUCE VANDERVEEN CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,701 | ERROR | [CSLB][Network/Parse Error] Error scraping BSA FLOORING & WINDOW COVERINGS | Company: BSA FLOORING & WINDOW COVERINGS | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,710 | ERROR | [CSLB][Network/Parse Error] Error scraping BUENDIA EXCAVATION | Company: BUENDIA EXCAVATION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,718 | ERROR | [CSLB][Network/Parse Error] Error scraping BUILDERS & BEYOND LLC | Company: BUILDERS & BEYOND LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,730 | ERROR | [CSLB][Network/Parse Error] Error scraping C ME TRIM COMPANY INC | Company: C ME TRIM COMPANY INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,737 | ERROR | [CSLB][Network/Parse Error] Error scraping CALIFORNIA BATH SYSTEMS LLC | Company: CALIFORNIA BATH SYSTEMS LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,746 | ERROR | [CSLB][Network/Parse Error] Error scraping CALIFORNIA FIRE STOP INC | Company: CALIFORNIA FIRE STOP INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,753 | ERROR | [CSLB][Network/Parse Error] Error scraping CALIFORNIA PLUMBING SD INC | Company: CALIFORNIA PLUMBING SD INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,763 | ERROR | [CSLB][Network/Parse Error] Error scraping CALPORTLAND | Company: CALPORTLAND | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,770 | ERROR | [CSLB][Network/Parse Error] Error scraping CARLSON LATH & PLASTER INC | Company: CARLSON LATH & PLASTER INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,781 | ERROR | [CSLB][Network/Parse Error] Error scraping CARPET LADY | Company: CARPET LADY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,796 | ERROR | [CSLB][Network/Parse Error] Error scraping CARPETERIA CARPET ONE FLOOR | Company: CARPETERIA CARPET ONE FLOOR | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,804 | ERROR | [CSLB][Network/Parse Error] Error scraping CARPETERIA CARPET ONE FLOOR AND HOME | Company: CARPETERIA CARPET ONE FLOOR AND HOME | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,815 | ERROR | [CSLB][Network/Parse Error] Error scraping CARRILLO ROBERT M | Company: CARRILLO ROBERT M | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,829 | ERROR | [CSLB][Network/Parse Error] Error scraping CASTILLO ELY | Company: CASTILLO ELY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,836 | ERROR | [CSLB][Network/Parse Error] Error scraping CEMENT CUTTING INC | Company: CEMENT CUTTING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,849 | ERROR | [CSLB][Network/Parse Error] Error scraping CEMEX CONST MTI PAC LLC | Company: CEMEX CONST MTI PAC LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,862 | ERROR | [CSLB][Network/Parse Error] Error scraping CEMEX CONST MTL PAC LLC | Company: CEMEX CONST MTL PAC LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,871 | ERROR | [CSLB][Network/Parse Error] Error scraping CHAPARRAL BUILDERS LLC | Company: CHAPARRAL BUILDERS LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,881 | ERROR | [CSLB][Network/Parse Error] Error scraping CITY ELECTRIC SUPPLY COMPANY | Company: CITY ELECTRIC SUPPLY COMPANY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,890 | ERROR | [CSLB][Network/Parse Error] Error scraping CJ DON ELECTRIC INC | Company: CJ DON ELECTRIC INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,903 | ERROR | [CSLB][Network/Parse Error] Error scraping CLAIREMONT EQUIPMENT CO | Company: CLAIREMONT EQUIPMENT CO | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,915 | ERROR | [CSLB][Network/Parse Error] Error scraping COMMERCIAL CONTROLS CORPORATION | Company: COMMERCIAL CONTROLS CORPORATION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,928 | ERROR | [CSLB][Network/Parse Error] Error scraping COMMUNITY MOBILE HOME SERVICES INC | Company: COMMUNITY MOBILE HOME SERVICES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,936 | ERROR | [CSLB][Network/Parse Error] Error scraping CONMEX INC | Company: CONMEX INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,947 | ERROR | [CSLB][Network/Parse Error] Error scraping CONSOLIDATED ELECTRICAL DISTRIBUTORS INC | Company: CONSOLIDATED ELECTRICAL DISTRIBUTORS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,956 | ERROR | [CSLB][Network/Parse Error] Error scraping CORKY S PEST CONTROL | Company: CORKY S PEST CONTROL | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,965 | ERROR | [CSLB][Network/Parse Error] Error scraping CORKYS PEST CONTROL | Company: CORKYS PEST CONTROL | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,973 | ERROR | [CSLB][Network/Parse Error] Error scraping CORONADO DOORS AND WINDOWS INC | Company: CORONADO DOORS AND WINDOWS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,980 | ERROR | [CSLB][Network/Parse Error] Error scraping COVINGTON CONSTRUCTION & RESTORATION INC | Company: COVINGTON CONSTRUCTION & RESTORATION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,985 | ERROR | [CSLB][Network/Parse Error] Error scraping CRIMSON MARIE COMPANY | Company: CRIMSON MARIE COMPANY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:48,994 | ERROR | [CSLB][Network/Parse Error] Error scraping CUTTING EDGE DRYWALL INC | Company: CUTTING EDGE DRYWALL INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,000 | ERROR | [CSLB][Network/Parse Error] Error scraping D AMTO CONVERSANO INC P C | Company: D AMTO CONVERSANO INC P C | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,006 | ERROR | [CSLB][Network/Parse Error] Error scraping DEXCORE RESTORATION | Company: DEXCORE RESTORATION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,013 | ERROR | [CSLB][Network/Parse Error] Error scraping DIAMOND ENVIRONMENTAL SERVICES LP | Company: DIAMOND ENVIRONMENTAL SERVICES LP | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,019 | ERROR | [CSLB][Network/Parse Error] Error scraping DIAZ FLOOR COVERING SPECIALIST LLC | Company: DIAZ FLOOR COVERING SPECIALIST LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,025 | ERROR | [CSLB][Network/Parse Error] Error scraping DIRECT BUILDERS INC | Company: DIRECT BUILDERS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,032 | ERROR | [CSLB][Network/Parse Error] Error scraping DURAN EDWARD | Company: DURAN EDWARD | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,037 | ERROR | [CSLB][Network/Parse Error] Error scraping E DRAINS INC | Company: E DRAINS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,044 | ERROR | [CSLB][Network/Parse Error] Error scraping EAGLE PAVING LLC | Company: EAGLE PAVING LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,050 | ERROR | [CSLB][Network/Parse Error] Error scraping ECL FLOORING INC | Company: ECL FLOORING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,056 | ERROR | [CSLB][Network/Parse Error] Error scraping ECONOMY RESTAURANT EQUIPMENT & SUPPLY CO | Company: ECONOMY RESTAURANT EQUIPMENT & SUPPLY CO | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,063 | ERROR | [CSLB][Network/Parse Error] Error scraping EDGE MECHANICAL | Company: EDGE MECHANICAL | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,070 | ERROR | [CSLB][Network/Parse Error] Error scraping ELITE ROOTER INC | Company: ELITE ROOTER INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,077 | ERROR | [CSLB][Network/Parse Error] Error scraping ELOR ENERGY INC | Company: ELOR ENERGY INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,082 | ERROR | [CSLB][Network/Parse Error] Error scraping EMERGENCY MITIGATION SERVICES RESTORATION INC | Company: EMERGENCY MITIGATION SERVICES RESTORATION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,088 | ERROR | [CSLB][Network/Parse Error] Error scraping ENGEO INCORPORATED | Company: ENGEO INCORPORATED | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,095 | ERROR | [CSLB][Network/Parse Error] Error scraping ESTRELLA DANIEL H | Company: ESTRELLA DANIEL H | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,101 | ERROR | [CSLB][Network/Parse Error] Error scraping EVOLUTION MECHANICAL INC | Company: EVOLUTION MECHANICAL INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,110 | ERROR | [CSLB][Network/Parse Error] Error scraping EXCLUSIVE PROPERTY RESTORATION & CONSTRUCTION INC | Company: EXCLUSIVE PROPERTY RESTORATION & CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,116 | ERROR | [CSLB][Network/Parse Error] Error scraping EXPERICON CONSTRUCTION INC | Company: EXPERICON CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,124 | ERROR | [CSLB][Network/Parse Error] Error scraping EXPRESS CONTRACTORS INC | Company: EXPRESS CONTRACTORS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,131 | ERROR | [CSLB][Network/Parse Error] Error scraping FALLBROOK EQUIPMENT RENTALS | Company: FALLBROOK EQUIPMENT RENTALS | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,135 | ERROR | [CSLB][Network/Parse Error] Error scraping FERGUSON ENTERPRISES LLC | Company: FERGUSON ENTERPRISES LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,143 | ERROR | [CSLB][Network/Parse Error] Error scraping FERGUSON FIRE & FABRICATION INC | Company: FERGUSON FIRE & FABRICATION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,148 | ERROR | [CSLB][Network/Parse Error] Error scraping FINISHING TOUCH MOULDING INC | Company: FINISHING TOUCH MOULDING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,154 | ERROR | [CSLB][Network/Parse Error] Error scraping FIRST CLASS ELECTRIC INC | Company: FIRST CLASS ELECTRIC INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,161 | ERROR | [CSLB][Network/Parse Error] Error scraping FOREVER BUILDERS INC | Company: FOREVER BUILDERS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,166 | ERROR | [CSLB][Network/Parse Error] Error scraping FORTIS MILLWORKS | Company: FORTIS MILLWORKS | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,173 | ERROR | [CSLB][Network/Parse Error] Error scraping FOUNDATION BUILDING MATERIALS LLC | Company: FOUNDATION BUILDING MATERIALS LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,179 | ERROR | [CSLB][Network/Parse Error] Error scraping FST SAND & GRAVEL INC | Company: FST SAND & GRAVEL INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,184 | ERROR | [CSLB][Network/Parse Error] Error scraping FULLEMTEC ELECTRIC | Company: FULLEMTEC ELECTRIC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,192 | ERROR | [CSLB][Network/Parse Error] Error scraping FUSION TECHNOLOGIES | Company: FUSION TECHNOLOGIES | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,197 | ERROR | [CSLB][Network/Parse Error] Error scraping GANAHL LUMBER COMPANY | Company: GANAHL LUMBER COMPANY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,205 | ERROR | [CSLB][Network/Parse Error] Error scraping GELD CONSTRUCTION INC | Company: GELD CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,214 | ERROR | [CSLB][Network/Parse Error] Error scraping GLOBAL PLUMBING AND FIRE SUPPLY | Company: GLOBAL PLUMBING AND FIRE SUPPLY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,220 | ERROR | [CSLB][Network/Parse Error] Error scraping GONZALEZ VICTOR | Company: GONZALEZ VICTOR | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,227 | ERROR | [CSLB][Network/Parse Error] Error scraping GRADING PLUMBING SITE CONSTRUCTION INC | Company: GRADING PLUMBING SITE CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,234 | ERROR | [CSLB][Network/Parse Error] Error scraping GREENTECH RENEWABLES | Company: GREENTECH RENEWABLES | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,241 | ERROR | [CSLB][Network/Parse Error] Error scraping GSC CONCRETE CONSTRUCTION INC | Company: GSC CONCRETE CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,247 | ERROR | [CSLB][Network/Parse Error] Error scraping HADLEY ENGINEERING | Company: HADLEY ENGINEERING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,253 | ERROR | [CSLB][Network/Parse Error] Error scraping HAJOCA CORPORATION | Company: HAJOCA CORPORATION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,261 | ERROR | [CSLB][Network/Parse Error] Error scraping HALE & SONS PLUMBING INC | Company: HALE & SONS PLUMBING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,265 | ERROR | [CSLB][Network/Parse Error] Error scraping HARVEY INC | Company: HARVEY INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,272 | ERROR | [CSLB][Network/Parse Error] Error scraping HAVEN DESIGN & BUILD INC | Company: HAVEN DESIGN & BUILD INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,279 | ERROR | [CSLB][Network/Parse Error] Error scraping HC WEST LLC | Company: HC WEST LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,284 | ERROR | [CSLB][Network/Parse Error] Error scraping HERC RENTALS INC | Company: HERC RENTALS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,291 | ERROR | [CSLB][Network/Parse Error] Error scraping HIGHLAND PM LLC | Company: HIGHLAND PM LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,296 | ERROR | [CSLB][Network/Parse Error] Error scraping HILLER COMPANIES LLC | Company: HILLER COMPANIES LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,302 | ERROR | [CSLB][Network/Parse Error] Error scraping HOLIDAY CARPET & FLOOR COVERING INC | Company: HOLIDAY CARPET & FLOOR COVERING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,310 | ERROR | [CSLB][Network/Parse Error] Error scraping HOWARD AND SONS INC | Company: HOWARD AND SONS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,315 | ERROR | [CSLB][Network/Parse Error] Error scraping HOWARD INDUSTRIES | Company: HOWARD INDUSTRIES | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,322 | ERROR | [CSLB][Network/Parse Error] Error scraping ICONIK BUILDERS INC | Company: ICONIK BUILDERS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,328 | ERROR | [CSLB][Network/Parse Error] Error scraping INTEGRITY CABLING SYSTEMS INC | Company: INTEGRITY CABLING SYSTEMS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,332 | ERROR | [CSLB][Network/Parse Error] Error scraping INTERMARK GROUP INC | Company: INTERMARK GROUP INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,339 | ERROR | [CSLB][Network/Parse Error] Error scraping J GINGER MASONRY LP | Company: J GINGER MASONRY LP | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,345 | ERROR | [CSLB][Network/Parse Error] Error scraping JAAM BUILDERS INC | Company: JAAM BUILDERS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,351 | ERROR | [CSLB][Network/Parse Error] Error scraping JARAMILLO ALEJANDRA | Company: JARAMILLO ALEJANDRA | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,355 | ERROR | [CSLB][Network/Parse Error] Error scraping JB HOME IMPROVEMENT INC | Company: JB HOME IMPROVEMENT INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,361 | ERROR | [CSLB][Network/Parse Error] Error scraping JCIS ROOFING INC | Company: JCIS ROOFING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,366 | ERROR | [CSLB][Network/Parse Error] Error scraping JENSEN MAINTENANCE AND CONSTRUCTION INC | Company: JENSEN MAINTENANCE AND CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,372 | ERROR | [CSLB][Network/Parse Error] Error scraping JIM PYER PLASTERING | Company: JIM PYER PLASTERING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,378 | ERROR | [CSLB][Network/Parse Error] Error scraping JJ&S ASBESTOS REMOVAL INC | Company: JJ&S ASBESTOS REMOVAL INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,385 | ERROR | [CSLB][Network/Parse Error] Error scraping JOHNNY ELECTRIC INC | Company: JOHNNY ELECTRIC INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,393 | ERROR | [CSLB][Network/Parse Error] Error scraping JR GARZA CONSTRUCTION & MANAGEMENT INC | Company: JR GARZA CONSTRUCTION & MANAGEMENT INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,399 | ERROR | [CSLB][Network/Parse Error] Error scraping KING CUSTOM METAL INC | Company: KING CUSTOM METAL INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,403 | ERROR | [CSLB][Network/Parse Error] Error scraping KINSLO CONTRACT GLAZING | Company: KINSLO CONTRACT GLAZING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,411 | ERROR | [CSLB][Network/Parse Error] Error scraping KONE INC | Company: KONE INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,415 | ERROR | [CSLB][Network/Parse Error] Error scraping L&W SUPPLY CORPORATION | Company: L&W SUPPLY CORPORATION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,421 | ERROR | [CSLB][Network/Parse Error] Error scraping LFS ENERGY | Company: LFS ENERGY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,427 | ERROR | [CSLB][Network/Parse Error] Error scraping M N MAUZY MECHANICAL | Company: M N MAUZY MECHANICAL | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,433 | ERROR | [CSLB][Network/Parse Error] Error scraping M W REID WELDING INC | Company: M W REID WELDING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,439 | ERROR | [CSLB][Network/Parse Error] Error scraping MAIN ELECTRIC SUPPLY COMPANY LLC | Company: MAIN ELECTRIC SUPPLY COMPANY LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,444 | ERROR | [CSLB][Network/Parse Error] Error scraping MARBITE CONSTRUCTION INC | Company: MARBITE CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,449 | ERROR | [CSLB][Network/Parse Error] Error scraping MARBRITE CONSTRUCTION INC | Company: MARBRITE CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,453 | ERROR | [CSLB][Network/Parse Error] Error scraping MARQ PLASTERING INC | Company: MARQ PLASTERING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,460 | ERROR | [CSLB][Network/Parse Error] Error scraping MARTIN MARIETTA MATERIALS INC | Company: MARTIN MARIETTA MATERIALS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,465 | ERROR | [CSLB][Network/Parse Error] Error scraping MBC BUILDERS INC | Company: MBC BUILDERS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,472 | ERROR | [CSLB][Network/Parse Error] Error scraping MCDANNALD SYSTEMS INC | Company: MCDANNALD SYSTEMS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,478 | ERROR | [CSLB][Network/Parse Error] Error scraping MCELHANEY CONSTRUCTION INC | Company: MCELHANEY CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,482 | ERROR | [CSLB][Network/Parse Error] Error scraping MEGA PARTS DISTRIBUTORS INC | Company: MEGA PARTS DISTRIBUTORS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,488 | ERROR | [CSLB][Network/Parse Error] Error scraping MG GENERAL CONTRACTING INC | Company: MG GENERAL CONTRACTING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,494 | ERROR | [CSLB][Network/Parse Error] Error scraping MODERN BUILDING SUPPLY INC | Company: MODERN BUILDING SUPPLY INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,500 | ERROR | [CSLB][Network/Parse Error] Error scraping MONARCH INSULATION | Company: MONARCH INSULATION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,505 | ERROR | [CSLB][Network/Parse Error] Error scraping MULHOLLAND SECURITY CENTERS LLC | Company: MULHOLLAND SECURITY CENTERS LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,511 | ERROR | [CSLB][Network/Parse Error] Error scraping NARAYANAN RAJ | Company: NARAYANAN RAJ | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,516 | ERROR | [CSLB][Network/Parse Error] Error scraping NATIONAL AIR INC | Company: NATIONAL AIR INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,523 | ERROR | [CSLB][Network/Parse Error] Error scraping NATIONAL VENTILATING & EQUIPMENT CO | Company: NATIONAL VENTILATING & EQUIPMENT CO | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,529 | ERROR | [CSLB][Network/Parse Error] Error scraping NEMACO INC | Company: NEMACO INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,533 | ERROR | [CSLB][Network/Parse Error] Error scraping NORTH AMERICAN DIVERSIFIED | Company: NORTH AMERICAN DIVERSIFIED | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,538 | ERROR | [CSLB][Network/Parse Error] Error scraping NUERA CONTRACTING LP | Company: NUERA CONTRACTING LP | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,569 | ERROR | [CSLB][Network/Parse Error] Error scraping OATES BRAD | Company: OATES BRAD | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,602 | ERROR | [CSLB][Network/Parse Error] Error scraping OPTIMAL REMODELING AND DESIGN | Company: OPTIMAL REMODELING AND DESIGN | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,639 | ERROR | [CSLB][Network/Parse Error] Error scraping OPTIMUS PRIME TRUCKING INC | Company: OPTIMUS PRIME TRUCKING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,648 | ERROR | [CSLB][Network/Parse Error] Error scraping ORTIZ TRACTOR SERVICE | Company: ORTIZ TRACTOR SERVICE | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,656 | ERROR | [CSLB][Network/Parse Error] Error scraping ORW CONCRETE INC | Company: ORW CONCRETE INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,674 | ERROR | [CSLB][Network/Parse Error] Error scraping P W STEPHENS ENVIRONMENTAL INC | Company: P W STEPHENS ENVIRONMENTAL INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,693 | ERROR | [CSLB][Network/Parse Error] Error scraping PACIFIC COAST DRYWALL LLC | Company: PACIFIC COAST DRYWALL LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,699 | ERROR | [CSLB][Network/Parse Error] Error scraping PACIFIC SOUTHWEST STRUCTURES INC | Company: PACIFIC SOUTHWEST STRUCTURES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,705 | ERROR | [CSLB][Network/Parse Error] Error scraping PADILLA ERIK | Company: PADILLA ERIK | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,711 | ERROR | [CSLB][Network/Parse Error] Error scraping PALO | Company: PALO | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,718 | ERROR | [CSLB][Network/Parse Error] Error scraping PARA QUALITY CONSTRUCTION INC | Company: PARA QUALITY CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,725 | ERROR | [CSLB][Network/Parse Error] Error scraping PATRICK MCCARROLL LLC | Company: PATRICK MCCARROLL LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,731 | ERROR | [CSLB][Network/Parse Error] Error scraping PAUL DAVIS RESTORATION OF SOUTH SAN DIEGO | Company: PAUL DAVIS RESTORATION OF SOUTH SAN DIEGO | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,736 | ERROR | [CSLB][Network/Parse Error] Error scraping PAVEMENT RECYLING SYSTEMS INC | Company: PAVEMENT RECYLING SYSTEMS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,744 | ERROR | [CSLB][Network/Parse Error] Error scraping PCIW STEEL CORP | Company: PCIW STEEL CORP | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,749 | ERROR | [CSLB][Network/Parse Error] Error scraping PDI COATINGS | Company: PDI COATINGS | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,755 | ERROR | [CSLB][Network/Parse Error] Error scraping PELED CONSTRUCTION INC | Company: PELED CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,761 | ERROR | [CSLB][Network/Parse Error] Error scraping PORTER RENTS LLC | Company: PORTER RENTS LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,767 | ERROR | [CSLB][Network/Parse Error] Error scraping POSH DESIGN | Company: POSH DESIGN | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,774 | ERROR | [CSLB][Network/Parse Error] Error scraping PREMAN ROOFING INC | Company: PREMAN ROOFING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,780 | ERROR | [CSLB][Network/Parse Error] Error scraping PRESTIGE CONTRACTING INC | Company: PRESTIGE CONTRACTING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,788 | ERROR | [CSLB][Network/Parse Error] Error scraping PRIMECO | Company: PRIMECO | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,794 | ERROR | [CSLB][Network/Parse Error] Error scraping PRO VIGIL INC | Company: PRO VIGIL INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,801 | ERROR | [CSLB][Network/Parse Error] Error scraping PROGRESSIVE INVESTMENTS INC | Company: PROGRESSIVE INVESTMENTS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,809 | ERROR | [CSLB][Network/Parse Error] Error scraping PULIDO CLEANING & RESTORATION | Company: PULIDO CLEANING & RESTORATION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,815 | ERROR | [CSLB][Network/Parse Error] Error scraping PURE EFFECT INC | Company: PURE EFFECT INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,823 | ERROR | [CSLB][Network/Parse Error] Error scraping QUICK DRY FLOOD SERVICES | Company: QUICK DRY FLOOD SERVICES | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,830 | ERROR | [CSLB][Network/Parse Error] Error scraping R A GREENE CORPORATION | Company: R A GREENE CORPORATION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,835 | ERROR | [CSLB][Network/Parse Error] Error scraping RCP BLOCK & BRICK INC | Company: RCP BLOCK & BRICK INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,843 | ERROR | [CSLB][Network/Parse Error] Error scraping REECE SUPPLY LLC | Company: REECE SUPPLY LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,848 | ERROR | [CSLB][Network/Parse Error] Error scraping RELIABLE FIRE WAER RESTORATION SERVICES INC | Company: RELIABLE FIRE WAER RESTORATION SERVICES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,855 | ERROR | [CSLB][Network/Parse Error] Error scraping REXEL USA INC | Company: REXEL USA INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,862 | ERROR | [CSLB][Network/Parse Error] Error scraping RICK SOMERS CONSTRUCTION INC | Company: RICK SOMERS CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,869 | ERROR | [CSLB][Network/Parse Error] Error scraping RMP SUPPLY TRIM INC | Company: RMP SUPPLY TRIM INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,876 | ERROR | [CSLB][Network/Parse Error] Error scraping ROBERTSON S | Company: ROBERTSON S | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,883 | ERROR | [CSLB][Network/Parse Error] Error scraping RODRIGUEZ GENERAL CONTRACTING & CUSTOM PAINTING INC | Company: RODRIGUEZ GENERAL CONTRACTING & CUSTOM PAINTING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,889 | ERROR | [CSLB][Network/Parse Error] Error scraping ROOF MASTERS INC | Company: ROOF MASTERS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,895 | ERROR | [CSLB][Network/Parse Error] Error scraping ROOF SUPPLY G&F SAN DIEGO | Company: ROOF SUPPLY G&F SAN DIEGO | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,902 | ERROR | [CSLB][Network/Parse Error] Error scraping ROWAN ELECTRIC | Company: ROWAN ELECTRIC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,911 | ERROR | [CSLB][Network/Parse Error] Error scraping RSI ROOFING | Company: RSI ROOFING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,916 | ERROR | [CSLB][Network/Parse Error] Error scraping SACRED LIFE DESIGNS | Company: SACRED LIFE DESIGNS | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,922 | ERROR | [CSLB][Network/Parse Error] Error scraping SAFEWAY ELECTRIC | Company: SAFEWAY ELECTRIC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,929 | ERROR | [CSLB][Network/Parse Error] Error scraping SAN DIEGO FLOORING AND DECOR INC | Company: SAN DIEGO FLOORING AND DECOR INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,934 | ERROR | [CSLB][Network/Parse Error] Error scraping SANTOS GREGORY | Company: SANTOS GREGORY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,940 | ERROR | [CSLB][Network/Parse Error] Error scraping SCHILLING PARADISE CORP | Company: SCHILLING PARADISE CORP | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,946 | ERROR | [CSLB][Network/Parse Error] Error scraping SCHMIDT FIRE PROTECTION COMPANY INC | Company: SCHMIDT FIRE PROTECTION COMPANY INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,953 | ERROR | [CSLB][Network/Parse Error] Error scraping SCOTT ARENT PIPELINE | Company: SCOTT ARENT PIPELINE | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,959 | ERROR | [CSLB][Network/Parse Error] Error scraping SEASIDE WATERPROOFING | Company: SEASIDE WATERPROOFING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,965 | ERROR | [CSLB][Network/Parse Error] Error scraping SEMPER SOLARIS CONSTRUCTION INC | Company: SEMPER SOLARIS CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,973 | ERROR | [CSLB][Network/Parse Error] Error scraping SERVICEMASTER ABSOLUTE WATER & FIRE DAMAGE SERVICES | Company: SERVICEMASTER ABSOLUTE WATER & FIRE DAMAGE SERVICES | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,980 | ERROR | [CSLB][Network/Parse Error] Error scraping SERVPRO OF NORTH VISTA/ SAN MARCOS | Company: SERVPRO OF NORTH VISTA/ SAN MARCOS | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,986 | ERROR | [CSLB][Network/Parse Error] Error scraping SERVPRO OF NORTH VISTA/SAN MARCOS | Company: SERVPRO OF NORTH VISTA/SAN MARCOS | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:49,995 | ERROR | [CSLB][Network/Parse Error] Error scraping SERVPRO OF NORTH VISTA/SAN MARCOS/ESCONDIDO/CARLSBAD | Company: SERVPRO OF NORTH VISTA/SAN MARCOS/ESCONDIDO/CARLSBAD | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,002 | ERROR | [CSLB][Network/Parse Error] Error scraping SHADOWCREST ROOFING INC | Company: SHADOWCREST ROOFING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,010 | ERROR | [CSLB][Network/Parse Error] Error scraping SHELBY AND SONS INC | Company: SHELBY AND SONS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,017 | ERROR | [CSLB][Network/Parse Error] Error scraping SHERWIN WILLIAMS COMPANY | Company: SHERWIN WILLIAMS COMPANY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,025 | ERROR | [CSLB][Network/Parse Error] Error scraping SITEONE LANDSCAPE SUPPLY | Company: SITEONE LANDSCAPE SUPPLY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,032 | ERROR | [CSLB][Network/Parse Error] Error scraping SKYLINE COMMERCIAL INTERIORS INC | Company: SKYLINE COMMERCIAL INTERIORS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,041 | ERROR | [CSLB][Network/Parse Error] Error scraping SKYLINE STEEL INC | Company: SKYLINE STEEL INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,049 | ERROR | [CSLB][Network/Parse Error] Error scraping SO CAL A C SUPPLY CO INC | Company: SO CAL A C SUPPLY CO INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,057 | ERROR | [CSLB][Network/Parse Error] Error scraping SOLAR TECH ENERGY SYSTEMS INC | Company: SOLAR TECH ENERGY SYSTEMS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,065 | ERROR | [CSLB][Network/Parse Error] Error scraping SOLID RESTORATION INC | Company: SOLID RESTORATION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,073 | ERROR | [CSLB][Network/Parse Error] Error scraping SOUTHERN CONTRACTING COMPANY | Company: SOUTHERN CONTRACTING COMPANY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,081 | ERROR | [CSLB][Network/Parse Error] Error scraping SOUTHLAND FLOOR SYSTEMS INC | Company: SOUTHLAND FLOOR SYSTEMS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,090 | ERROR | [CSLB][Network/Parse Error] Error scraping SOUTHWEST AM LLC | Company: SOUTHWEST AM LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,097 | ERROR | [CSLB][Network/Parse Error] Error scraping SPECIALTY DISTRIBUTION GROUP LLC | Company: SPECIALTY DISTRIBUTION GROUP LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,104 | ERROR | [CSLB][Network/Parse Error] Error scraping SRS DISTRIBUTION | Company: SRS DISTRIBUTION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,113 | ERROR | [CSLB][Network/Parse Error] Error scraping SSW MECHANICAL CONSTRUCTION INC | Company: SSW MECHANICAL CONSTRUCTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,118 | ERROR | [CSLB][Network/Parse Error] Error scraping STEELER INC | Company: STEELER INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,128 | ERROR | [CSLB][Network/Parse Error] Error scraping STELLAR SOLAR | Company: STELLAR SOLAR | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,134 | ERROR | [CSLB][Network/Parse Error] Error scraping STRANG HEATING AND AIR CONDITIONING INC | Company: STRANG HEATING AND AIR CONDITIONING INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,143 | ERROR | [CSLB][Network/Parse Error] Error scraping SUNBELT RENTALS INC | Company: SUNBELT RENTALS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,150 | ERROR | [CSLB][Network/Parse Error] Error scraping SUNLUX | Company: SUNLUX | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,158 | ERROR | [CSLB][Network/Parse Error] Error scraping SUNSTATE EQUIPMENT CO LLC | Company: SUNSTATE EQUIPMENT CO LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,164 | ERROR | [CSLB][Network/Parse Error] Error scraping SUPERIOR ABATEMENT SERVICES INC | Company: SUPERIOR ABATEMENT SERVICES INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,172 | ERROR | [CSLB][Network/Parse Error] Error scraping SUPERIOR FLOOD RESTORATION INC | Company: SUPERIOR FLOOD RESTORATION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,178 | ERROR | [CSLB][Network/Parse Error] Error scraping SUPERIOR READY MIX CONCRETE LP | Company: SUPERIOR READY MIX CONCRETE LP | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,185 | ERROR | [CSLB][Network/Parse Error] Error scraping SWINERTON BUILDERS | Company: SWINERTON BUILDERS | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,192 | ERROR | [CSLB][Network/Parse Error] Error scraping SYSTEM PAVERS | Company: SYSTEM PAVERS | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,198 | ERROR | [CSLB][Network/Parse Error] Error scraping TEAM 1 RESTORATION INC | Company: TEAM 1 RESTORATION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,204 | ERROR | [CSLB][Network/Parse Error] Error scraping TECHNIC MODULAR CORPORATION | Company: TECHNIC MODULAR CORPORATION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,212 | ERROR | [CSLB][Network/Parse Error] Error scraping THOMPSON CONSTRUCTION SUPPLY | Company: THOMPSON CONSTRUCTION SUPPLY | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,217 | ERROR | [CSLB][Network/Parse Error] Error scraping THUNDER JONES CONTRACTING GROUP INC | Company: THUNDER JONES CONTRACTING GROUP INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,224 | ERROR | [CSLB][Network/Parse Error] Error scraping TITAN FIRE PROTECTION INC | Company: TITAN FIRE PROTECTION INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,232 | ERROR | [CSLB][Network/Parse Error] Error scraping TOP TIER RESTORATION | Company: TOP TIER RESTORATION | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,238 | ERROR | [CSLB][Network/Parse Error] Error scraping TROY S TRUSTEES LLC | Company: TROY S TRUSTEES LLC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,245 | ERROR | [CSLB][Network/Parse Error] Error scraping UNIQUE BUILDING GROUP INC | Company: UNIQUE BUILDING GROUP INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,252 | ERROR | [CSLB][Network/Parse Error] Error scraping UNITIS INC | Company: UNITIS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,259 | ERROR | [CSLB][Network/Parse Error] Error scraping UNIVERSAL SHEET METAL | Company: UNIVERSAL SHEET METAL | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,265 | ERROR | [CSLB][Network/Parse Error] Error scraping VCSD INC | Company: VCSD INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,271 | ERROR | [CSLB][Network/Parse Error] Error scraping VERDUGO CONCRETE | Company: VERDUGO CONCRETE | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,278 | ERROR | [CSLB][Network/Parse Error] Error scraping VERT ENVIRONMENTAL | Company: VERT ENVIRONMENTAL | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,283 | ERROR | [CSLB][Network/Parse Error] Error scraping WALTERS WHOLESALE ELECTRIC | Company: WALTERS WHOLESALE ELECTRIC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,289 | ERROR | [CSLB][Network/Parse Error] Error scraping WEST COAST RESTORATION & CLEANING | Company: WEST COAST RESTORATION & CLEANING | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,296 | ERROR | [CSLB][Network/Parse Error] Error scraping WINSUPPLY VISTA CA CO | Company: WINSUPPLY VISTA CA CO | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx
+2025-09-22 18:11:50,301 | ERROR | [CSLB][Network/Parse Error] Error scraping Y N PROFESIONAL BUILDERS INC | Company: Y N PROFESIONAL BUILDERS INC | URL: https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx

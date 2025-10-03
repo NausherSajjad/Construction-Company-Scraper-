@@ -101,12 +101,39 @@
 # Final integration code
 
 import time
+import re
+import logging
+from logging.handlers import RotatingFileHandler
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
 
-GROWJO_URL = "https://growjo.com/"  
+GROWJO_URL = "https://growjo.com/"
 
-# --- Helper function to safely clear and type ---
+# -----------------------------
+# Logging setup
+# -----------------------------
+logger = logging.getLogger("Growjo")
+logger.setLevel(logging.INFO)
+handler = RotatingFileHandler("scraper.log", maxBytes=2_000_000, backupCount=5)
+formatter = logging.Formatter("%(asctime)s - %(levelname)s - %(source)s - %(company)s - %(message)s")
+handler.setFormatter(formatter)
+logger.addHandler(handler)
+
+# -----------------------------
+# Name normalization
+# -----------------------------
+def normalize_name(name: str) -> str:
+    if not name:
+        return ""
+    name = name.lower().strip()
+    name = name.replace("&", "and")
+    name = re.sub(r"[^a-z0-9\s]", "", name)
+    name = re.sub(r"\s+", " ", name)
+    return name.strip()
+
+# -----------------------------
+# Helper: clear and type input
+# -----------------------------
 def clear_and_type_input(driver, element, value):
     current_value = element.get_attribute("value") or ""
     for _ in range(len(current_value)):
@@ -117,32 +144,44 @@ def clear_and_type_input(driver, element, value):
         time.sleep(0.05)
     element.send_keys(Keys.ENTER)
 
-# --- Growjo Scraper ---
+# -----------------------------
+# Growjo Scraper
+# -----------------------------
 def scrape_growjo_company(company_name, driver, wait, timeout=8):
     try:
-        # Open Growjo home
         driver.get(GROWJO_URL)
         time.sleep(2)
 
-        # Find search box and enter company name
+        # Enter company name
         search_box = wait.until(lambda d: d.find_element(By.ID, "query-downshift-input"))
         clear_and_type_input(driver, search_box, company_name)
         time.sleep(2)
 
-        # Wait for table of results
+        # Wait for table
         table = wait.until(lambda d: d.find_element(By.TAG_NAME, "table"))
-
-        # Get first valid row
         rows = table.find_elements(By.TAG_NAME, "tr")
         target_row = None
+
+        # Find exact matching row
         for r in rows:
             cells = r.find_elements(By.TAG_NAME, "td")
-            if len(cells) > 1 and any(cell.text.strip() for cell in cells):
+            if len(cells) < 2:
+                continue
+            company_cell = cells[1]
+            a_tags = company_cell.find_elements(By.TAG_NAME, "a")
+            if not a_tags:
+                continue
+            extracted_name = a_tags[-1].text.strip()
+            if normalize_name(extracted_name) == normalize_name(company_name):
                 target_row = r
                 break
+            else:
+                print(f"⚠️ Growjo mismatch → Input: '{company_name}', Found: '{extracted_name}'")
 
         if not target_row:
-            print(f"⚠️ Growjo → No results for {company_name}")
+            msg = "No matching row found"
+            print(f"⚠️ Growjo → {msg} for {company_name}")
+            logger.warning(msg, extra={'source': 'Growjo', 'company': company_name})
             return {}
 
         # Extract headers dynamically
@@ -153,17 +192,18 @@ def scrape_growjo_company(company_name, driver, wait, timeout=8):
         except:
             headers = [f"Column_{i+1}" for i in range(len(target_row.find_elements(By.TAG_NAME, "td")))]
 
-        # Extract values (skip last column which is usually a link)
-        cells = target_row.find_elements(By.TAG_NAME, "td")
+        # Extract data (skip last column = button)
         data = {}
+        cells = target_row.find_elements(By.TAG_NAME, "td")
         for i, cell in enumerate(cells[:-1]):
             header = headers[i] if i < len(headers) else f"Column_{i+1}"
-            data[header] = cell.text.strip()
+            data[header] = cell.text.strip() if cell.text.strip() else ""
 
         print(f"✅ Growjo scraping done for: {company_name}")
         return data
 
     except Exception as e:
-        print(f"❌ Growjo error {company_name}: {e}")
+        msg = f"Error scraping Growjo for {company_name}"
+        print(f"❌ {msg}")
+        logger.error(msg, extra={'source': 'Growjo', 'company': company_name})
         return {}
-
